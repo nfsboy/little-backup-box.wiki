@@ -16,6 +16,7 @@ Run the following command on the Raspberry Pi:
 curl -sSL https://raw.githubusercontent.com/nfsboy/little-backup-box/main/install-little-backup-box.sh | bash
 or to save the error-messages during installation to disk:
 curl -sSL https://raw.githubusercontent.com/nfsboy/little-backup-box/main/install-little-backup-box.sh | bash 2> install-error.log
+
 You will be asked if you want to install mejiro and comitup.
 Mejiro is an easy-to-use PHP web app for instant photo publishing.
 The comitup service establishes wifi connectivity for a headless Linux system, using wifi as the only access mechanism to the system. Access the box by its own wifi hotspot or connect it to a local wifi access point.
