@@ -14,7 +14,9 @@ Make sure that your Raspberry Pi is connected to the internet.
 Run the following command on the Raspberry Pi:
 
 curl -sSL https://raw.githubusercontent.com/nfsboy/little-backup-box/main/install-little-backup-box.sh | bash
+
 or to save the error-messages during installation to disk:
+
 curl -sSL https://raw.githubusercontent.com/nfsboy/little-backup-box/main/install-little-backup-box.sh | bash 2> install-error.log
 
 You will be asked if you want to install mejiro and comitup.
